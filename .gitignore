@@ -1,0 +1,18 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs & OS files
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor directories (Kiro .kiro/ MUST remain tracked for Kiroween 2026 compliance)
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# IMPORTANT: Do NOT ignore .kiro/ or any subfolder inside .kiro/

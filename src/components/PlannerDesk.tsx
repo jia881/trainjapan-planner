@@ -415,7 +415,7 @@ export default function PlannerDesk({
                     : 'border-rule bg-[#fffdf5] hover:bg-white'
                 }`}
               >
-                <span className="tabular text-xs font-black text-midori">DEMO {i + 1}</span>
+                <span className="tabular shrink-0 whitespace-nowrap text-xs font-black text-midori">DEMO {i + 1}</span>
                 <span className="leading-tight">{demo.name}</span>
               </button>
             ))}
@@ -423,11 +423,11 @@ export default function PlannerDesk({
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-2.5" aria-label="Trip inputs">
-          <div className="grid grid-cols-[1fr_auto_1fr] items-end gap-2">
-            <label>
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] sm:items-end">
+            <label className="block min-w-0">
               <span className="field-label">Origin 出発駅</span>
               <select
-                className="field-control"
+                className="field-control w-full min-w-0 max-w-full truncate"
                 value={origin}
                 onChange={(e) => setOrigin(e.target.value)}
               >
@@ -440,7 +440,7 @@ export default function PlannerDesk({
             </label>
             <button
               type="button"
-              className="desk-button px-2"
+              className="desk-button justify-self-start px-2 sm:justify-self-auto"
               aria-label="Swap origin and destination"
               title="Swap"
               onClick={() => {
@@ -450,10 +450,10 @@ export default function PlannerDesk({
             >
               <ArrowLeftRight aria-hidden="true" className="h-4 w-4" />
             </button>
-            <label>
+            <label className="block min-w-0">
               <span className="field-label">Destination 到着駅</span>
               <select
-                className="field-control"
+                className="field-control w-full min-w-0 max-w-full truncate"
                 value={destination}
                 onChange={(e) => setDestination(e.target.value)}
               >
@@ -469,12 +469,12 @@ export default function PlannerDesk({
             <p className="text-xs font-bold text-stamp">Pick two different stations to plan a trip.</p>
           )}
 
-          <div className="grid grid-cols-2 gap-2">
-            <label>
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+            <label className="block min-w-0">
               <span className="field-label">Departure 出発時刻</span>
               <input
                 type="time"
-                className="field-control tabular"
+                className="field-control tabular w-full min-w-0"
                 min="06:00"
                 max="22:30"
                 step={60}
@@ -483,10 +483,10 @@ export default function PlannerDesk({
                 onBlur={() => commitTime()}
               />
             </label>
-            <label>
+            <label className="block min-w-0">
               <span className="field-label">Transfer Pace 乗換</span>
               <select
-                className="field-control"
+                className="field-control w-full min-w-0"
                 value={String(pace)}
                 onChange={(e) => {
                   const next = PACES.find((p) => String(p.value) === e.target.value);

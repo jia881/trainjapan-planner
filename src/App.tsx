@@ -114,7 +114,7 @@ export default function App() {
       </div>
 
       <main className="mx-auto grid max-w-[1500px] gap-4 p-3 lg:grid-cols-[minmax(22rem,28rem)_minmax(0,1fr)]">
-        <div className={`${mobileTab === 'desk' ? 'block' : 'hidden'} space-y-4 lg:block`}>
+        <div className={`${mobileTab === 'desk' ? 'block' : 'hidden'} min-w-0 space-y-4 lg:block`}>
           <PlannerDesk
             dataset={DATASET}
             initialRequest={INITIAL_REQUEST}
@@ -140,7 +140,7 @@ export default function App() {
         <div
           className={`${
             mobileTab === 'sheet' ? 'block' : 'hidden'
-          } h-[78vh] lg:sticky lg:top-3 lg:block lg:h-[calc(100vh-7.5rem)] [&>section]:h-full`}
+          } min-w-0 h-[78vh] lg:sticky lg:top-3 lg:block lg:self-start lg:max-h-[calc(100vh-7.5rem)] [&>section]:h-full lg:[&>section]:max-h-full`}
         >
           <JikokuhyoGrid
             dataset={DATASET}

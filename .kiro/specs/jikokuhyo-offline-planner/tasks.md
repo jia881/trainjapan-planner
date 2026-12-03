@@ -59,7 +59,7 @@ Engine code in `src/engine/` must not import React or touch the DOM. Property te
   - Run `npm run validate:timetables` and `npm test`; both must pass. Ask the user if questions arise.
 
 - [x] 5. Implement the router
-  - [ ]* 5.1 Create shared test generators and the reference oracle (skipped along with optional property tests)
+- [x] 5.1 Create shared test generators and the reference oracle
     - In `src/engine/__tests__/generators.ts`, add bounded schema-valid generators for Dataset, PlanRequest, TransferPace, Itinerary, and SavedTrip
     - Add a simple brute-force earliest-arrival reference search (with an option to restrict to covered services) for model-based tests
     - _Requirements: 6.1, 6.2, 6.3, 8.4_

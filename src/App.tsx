@@ -1,23 +1,29 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Header from './components/Header';
 import JikokuhyoGrid from './components/JikokuhyoGrid';
 import KippuTicket from './components/KippuTicket';
 import PlannerDesk, { type RouteView } from './components/PlannerDesk';
+import TrainDiagram from './components/TrainDiagram';
 import { DATASET, PRESET_DEMOS } from './data/dataset';
 import { buildPlanOutcome, type PlanOutcome } from './engine/planOutcome';
+import { decodePlanHash } from './engine/shareHash';
+import { SERVICE_END_MINUTES, SERVICE_START_MINUTES } from './engine/time';
 import type { Direction, Itinerary, Leg, PlanRequest } from './engine/types';
 
 type MobileTab = 'desk' | 'sheet';
+type SheetView = 'jikokuhyo' | 'diagram';
 
-/** Preset Demo 2 (Tokyo → Hakata, Nozomi surcharge vs covered alternative) loads on first paint. */
-const INITIAL_DEMO = PRESET_DEMOS[1] ?? PRESET_DEMOS[0]!;
-const INITIAL_REQUEST: PlanRequest = {
-  originStationId: INITIAL_DEMO.originStationId,
-  destinationStationId: INITIAL_DEMO.destinationStationId,
-  departureMinutes: INITIAL_DEMO.departureMinutes,
-  transferPace: INITIAL_DEMO.transferPace,
-  jrPassEnabled: INITIAL_DEMO.jrPassEnabled,
-};
+/** Preset Demo 2 (Tokyo → Hakata, Nozomi surcharge vs covered alternative) is the fallback first paint. */
+const DEMO_REQUEST: PlanRequest = (() => {
+  const demo = PRESET_DEMOS[1] ?? PRESET_DEMOS[0]!;
+  return {
+    originStationId: demo.originStationId,
+    destinationStationId: demo.destinationStationId,
+    departureMinutes: demo.departureMinutes,
+    transferPace: demo.transferPace,
+    jrPassEnabled: demo.jrPassEnabled,
+  };
+})();
 
 function activeItinerary(outcome: PlanOutcome, view: RouteView): Itinerary | null {
   const alt = outcome.alternative;
@@ -31,17 +37,26 @@ function gridFocusFor(leg: Leg): { lineId: string; direction: Direction } | null
   return service ? { lineId: service.lineId, direction: service.direction } : null;
 }
 
-const INITIAL_OUTCOME = buildPlanOutcome(DATASET, INITIAL_REQUEST);
-const INITIAL_FIRST_LEG = activeItinerary(INITIAL_OUTCOME, 'primary')?.legs[0];
-const INITIAL_GRID: { lineId: string; direction: Direction } = (INITIAL_FIRST_LEG &&
-  gridFocusFor(INITIAL_FIRST_LEG)) || { lineId: DATASET.lines[0]?.id ?? '', direction: 'Down' };
-
+/** Valid `#plan=` hash from the address bar, else Demo 2. Evaluated once on first render. */
+function readInitialState() {
+  const hash = typeof window === 'undefined' ? '' : window.location.hash;
+  const request = decodePlanHash(hash, DATASET) ?? DEMO_REQUEST;
+  const outcome = buildPlanOutcome(DATASET, request);
+  const firstLeg = activeItinerary(outcome, 'primary')?.legs[0];
+  const grid: { lineId: string; direction: Direction } = (firstLeg && gridFocusFor(firstLeg)) || {
+    lineId: DATASET.lines[0]?.id ?? '',
+    direction: 'Down',
+  };
+  return { request, outcome, firstLeg, grid };
+}
 export default function App() {
-  const [outcome, setOutcome] = useState<PlanOutcome>(INITIAL_OUTCOME);
+  const [initial] = useState(readInitialState);
+  const [outcome, setOutcome] = useState<PlanOutcome>(initial.outcome);
   const [view, setView] = useState<RouteView>('primary');
-  const [selectedLegIndex, setSelectedLegIndex] = useState<number | null>(INITIAL_FIRST_LEG ? 0 : null);
-  const [grid, setGrid] = useState<{ lineId: string; direction: Direction }>(INITIAL_GRID);
+  const [selectedLegIndex, setSelectedLegIndex] = useState<number | null>(initial.firstLeg ? 0 : null);
+  const [grid, setGrid] = useState<{ lineId: string; direction: Direction }>(initial.grid);
   const [mobileTab, setMobileTab] = useState<MobileTab>('desk');
+  const [sheetView, setSheetView] = useState<SheetView>('jikokuhyo');
   const kippuRef = useRef<HTMLElement>(null);
 
   const itinerary = activeItinerary(outcome, view);
@@ -52,6 +67,39 @@ export default function App() {
     setOutcome(buildPlanOutcome(DATASET, request));
     setView('primary');
     setSelectedLegIndex(null);
+  }
+
+  // Opening a shared link in an already-open tab only changes the hash.
+  useEffect(() => {
+    function onHashChange() {
+      const request = decodePlanHash(window.location.hash, DATASET);
+      if (!request) return;
+      const next = buildPlanOutcome(DATASET, request);
+      const first = activeItinerary(next, 'primary')?.legs[0];
+      setOutcome(next);
+      setView('primary');
+      setSelectedLegIndex(first ? 0 : null);
+      const focus = first && gridFocusFor(first);
+      if (focus) setGrid(focus);
+    }
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  /** "Plan from here": the clicked stop becomes the origin and the desk re-plans immediately. */
+  function handlePickDeparture(stationId: string, minutes: number) {
+    const current = outcome.request;
+    let destinationStationId = current.destinationStationId;
+    if (destinationStationId === stationId) {
+      destinationStationId = stationId === 'STA_TOKYO' ? 'STA_HAKATA' : 'STA_TOKYO';
+    }
+    handlePlan({
+      ...current,
+      originStationId: stationId,
+      destinationStationId,
+      departureMinutes: Math.min(SERVICE_END_MINUTES, Math.max(SERVICE_START_MINUTES, minutes)),
+    });
+    setMobileTab('desk');
   }
 
   function handleViewChange(next: RouteView) {
@@ -117,7 +165,7 @@ export default function App() {
         <div className={`${mobileTab === 'desk' ? 'block' : 'hidden'} min-w-0 space-y-4 lg:block`}>
           <PlannerDesk
             dataset={DATASET}
-            initialRequest={INITIAL_REQUEST}
+            initialRequest={initial.request}
             outcome={outcome}
             activeView={view}
             onViewChange={handleViewChange}
@@ -133,24 +181,65 @@ export default function App() {
               itinerary={itinerary}
               jrPassEnabled={outcome.request.jrPassEnabled}
               routeLabel={view === 'covered' ? 'JR Pass covered-only route' : 'Fastest route'}
+              request={outcome.request}
             />
           )}
         </div>
 
         <div
           className={`${
-            mobileTab === 'sheet' ? 'block' : 'hidden'
-          } min-w-0 h-[78vh] lg:h-auto lg:sticky lg:top-3 lg:block lg:self-start lg:max-h-[calc(100vh-7.5rem)] [&>section]:h-full lg:[&>section]:h-auto lg:[&>section]:max-h-full`}
+            mobileTab === 'sheet' ? 'flex' : 'hidden'
+          } min-w-0 h-[78vh] flex-col gap-2 lg:flex lg:h-auto lg:sticky lg:top-3 lg:self-start lg:max-h-[calc(100vh-7.5rem)] [&>section]:min-h-0 [&>section]:flex-1 lg:[&>section]:flex-initial`}
         >
-          <JikokuhyoGrid
-            dataset={DATASET}
-            lineId={grid.lineId}
-            direction={grid.direction}
-            onLineChange={(lineId) => setGrid((g) => ({ ...g, lineId }))}
-            onDirectionChange={(direction) => setGrid((g) => ({ ...g, direction }))}
-            selectedLeg={selectedLeg}
-            jrPassEnabled={outcome.request.jrPassEnabled}
-          />
+          <div
+            role="group"
+            aria-label="Sheet view"
+            className="no-print inline-flex shrink-0 self-start overflow-hidden rounded-[2px] border border-ink"
+          >
+            <button
+              type="button"
+              aria-pressed={sheetView === 'jikokuhyo'}
+              onClick={() => setSheetView('jikokuhyo')}
+              className={`px-3 py-1 text-sm font-bold ${
+                sheetView === 'jikokuhyo' ? 'bg-shinkansen text-white' : 'bg-[#fffdf5] text-ink hover:bg-white'
+              }`}
+            >
+              Jikokuhyo <span lang="ja">時刻表</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed={sheetView === 'diagram'}
+              onClick={() => setSheetView('diagram')}
+              className={`border-l border-ink px-3 py-1 text-sm font-bold ${
+                sheetView === 'diagram' ? 'bg-shinkansen text-white' : 'bg-[#fffdf5] text-ink hover:bg-white'
+              }`}
+            >
+              Train Diagram <span lang="ja">列車ダイヤ</span>
+            </button>
+          </div>
+          {sheetView === 'jikokuhyo' ? (
+            <JikokuhyoGrid
+              dataset={DATASET}
+              lineId={grid.lineId}
+              direction={grid.direction}
+              onLineChange={(lineId) => setGrid((g) => ({ ...g, lineId }))}
+              onDirectionChange={(direction) => setGrid((g) => ({ ...g, direction }))}
+              selectedLeg={selectedLeg}
+              jrPassEnabled={outcome.request.jrPassEnabled}
+              onPickDeparture={handlePickDeparture}
+            />
+          ) : (
+            <TrainDiagram
+              dataset={DATASET}
+              lineId={grid.lineId}
+              direction={grid.direction}
+              onLineChange={(lineId) => setGrid((g) => ({ ...g, lineId }))}
+              onDirectionChange={(direction) => setGrid((g) => ({ ...g, direction }))}
+              selectedLeg={selectedLeg}
+              jrPassEnabled={outcome.request.jrPassEnabled}
+              onPickDeparture={handlePickDeparture}
+            />
+          )}
         </div>
       </main>
     </div>

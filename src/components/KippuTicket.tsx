@@ -1,7 +1,8 @@
-import type { Ref } from 'react';
-import { Download, Printer } from 'lucide-react';
-import type { Dataset, Itinerary, Leg, Station } from '../engine/types';
+import { useEffect, useRef, useState, type Ref } from 'react';
+import { Check, Download, Link2, Printer, Stamp } from 'lucide-react';
+import type { Dataset, Itinerary, Leg, PlanRequest, Station } from '../engine/types';
 import { formatHHMM } from '../engine/time';
+import { encodePlanHash } from '../engine/shareHash';
 import { DISCLAIMER_TEXT } from './Header';
 
 interface KippuTicketProps {
@@ -10,6 +11,8 @@ interface KippuTicketProps {
   jrPassEnabled: boolean;
   /** Short label for which route this slip shows, e.g. "Fastest route". */
   routeLabel: string;
+  /** The exact request behind this itinerary; encoded into the share link. */
+  request: PlanRequest;
   ref?: Ref<HTMLElement>;
 }
 
@@ -64,6 +67,40 @@ export function buildKippuText(
   return out.join('\r\n');
 }
 
+/** Full page URL carrying the plan hash, so the link reopens this exact trip offline. */
+export function buildShareUrl(request: PlanRequest): string {
+  const { origin, pathname, search } = window.location;
+  const base = origin && origin !== 'null' ? `${origin}${pathname}${search}` : `${pathname}${search}`;
+  return `${base}${encodePlanHash(request)}`;
+}
+
+/** Copies text with the async Clipboard API, falling back to a hidden textarea. */
+async function copyText(text: string): Promise<boolean> {
+  try {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      await navigator.clipboard.writeText(text);
+      return true;
+    }
+  } catch {
+    /* permission denied or insecure context: try the fallback */
+  }
+  try {
+    if (typeof document.execCommand !== 'function') return false;
+    const area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    area.select();
+    const ok = document.execCommand('copy');
+    area.remove();
+    return ok;
+  } catch {
+    return false;
+  }
+}
+
 function downloadText(filename: string, text: string): void {
   if (typeof URL === 'undefined' || typeof URL.createObjectURL !== 'function') return;
   const blob = new Blob(['\uFEFF', text], { type: 'text/plain;charset=utf-8' });
@@ -93,8 +130,24 @@ export default function KippuTicket({
   itinerary,
   jrPassEnabled,
   routeLabel,
+  request,
   ref,
 }: KippuTicketProps) {
+  // The stamp belongs to one itinerary: a new plan yields a new object and clears it.
+  const [stampedItinerary, setStampedItinerary] = useState<Itinerary | null>(null);
+  const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle');
+  const copyTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  useEffect(() => () => clearTimeout(copyTimer.current), []);
+
+  const stamped = stampedItinerary === itinerary;
+  const shareUrl = buildShareUrl(request);
+
+  async function handleCopy() {
+    const ok = await copyText(shareUrl);
+    clearTimeout(copyTimer.current);
+    setCopyState(ok ? 'copied' : 'failed');
+    copyTimer.current = setTimeout(() => setCopyState('idle'), 2000);
+  }
   const stations = new Map(dataset.stations.map((s) => [s.id, s]));
   const lines = new Map(dataset.lines.map((l) => [l.id, l]));
   const first: Leg | undefined = itinerary.legs[0];
@@ -115,7 +168,25 @@ export default function KippuTicket({
       id="kippu-slip"
       className="kippu-print-root outline-none"
     >
-      <div className="kippu-slip px-5 py-3">
+      <div className="kippu-slip px-5 py-3" data-stamped={stamped ? 'true' : undefined}>
+        <span aria-hidden="true" className="kippu-clip-notch" />
+        {stamped && (
+          <div
+            className="kippu-gate-stamp"
+            data-testid="kippu-gate-stamp"
+            role="img"
+            aria-label={`Gate inspection stamp 26.12.04 改札済 ${origin?.nameEn ?? first.boardStationId}`}
+          >
+            <span className="kippu-gate-stamp-date tabular">26.12.04</span>
+            <span lang="ja" className="kippu-gate-stamp-mark">
+              改札済
+            </span>
+            <span lang="ja" className="kippu-gate-stamp-station">
+              {origin?.nameJa ?? first.boardStationId}
+            </span>
+            <span className="kippu-gate-stamp-station-en">{origin?.nameEn}</span>
+          </div>
+        )}
         <div className="flex items-start justify-between gap-2 border-b-2 border-midori pb-1">
           <div>
             <p className="text-[0.65rem] font-black uppercase tracking-[0.25em] text-midori">
@@ -238,6 +309,36 @@ export default function KippuTicket({
           <Download aria-hidden="true" className="h-4 w-4" />
           Export .txt
         </button>
+        <button
+          type="button"
+          className={`desk-button ${stamped ? 'desk-button-stamp' : ''}`}
+          aria-pressed={stamped}
+          onClick={() => setStampedItinerary(stamped ? null : itinerary)}
+        >
+          <Stamp aria-hidden="true" className="h-4 w-4" />
+          Stamp <span lang="ja">改札入鋏</span>
+        </button>
+        <button type="button" className="desk-button" onClick={() => void handleCopy()}>
+          {copyState === 'copied' ? (
+            <Check aria-hidden="true" className="h-4 w-4" />
+          ) : (
+            <Link2 aria-hidden="true" className="h-4 w-4" />
+          )}
+          Copy Share Link
+        </button>
+      </div>
+      <div className="no-print mt-2 flex min-w-0 items-center gap-2">
+        <input
+          readOnly
+          aria-label="Share link"
+          value={shareUrl}
+          onFocus={(e) => e.currentTarget.select()}
+          className="field-control tabular min-w-0 flex-1 text-xs"
+        />
+        <span role="status" className="shrink-0 whitespace-nowrap text-xs font-black text-midori">
+          {copyState === 'copied' && 'Link Copied!'}
+          {copyState === 'failed' && <span className="text-stamp">Copy blocked: select the link</span>}
+        </span>
       </div>
     </section>
   );

@@ -26,14 +26,16 @@ Batch B tasks complete the Resurrection craft: interactive SVG diagrams (M1), of
 
 ### M1: Train Diagram SVG View
 
-- [ ] 1.1 Implement `src/components/TrainDiagram.tsx`
+- [x] 1.1 Implement `src/components/TrainDiagram.tsx`
+  - Delivered as a pure-SVG Marey stringline diagram (time on X, stations on Y, one polyline per train, dots on actual stops only, selected-leg overlay in stamp red with HH:MM badges, hover/click inspector, legend). This supersedes the vertical per-service layout described below.
   - Render a Service as a vertical SVG diagram with station stops, dwell times, and pass-through indicators
   - Highlight boarding and alighting stops with contrasting colors
   - Include a legend explaining symbols (レ, ∥) and colors
   - Render within 100ms on a modern laptop
   - _Requirements: M1.1–M1.5_
 
-- [ ] 1.2 Integrate TrainDiagram modal into Itinerary display
+- [x] 1.2 Integrate TrainDiagram modal into Itinerary display
+  - Delivered as a `Jikokuhyo 時刻表` / `Train Diagram 列車ダイヤ` view toggle in the right panel; selecting a leg overlays it on the diagram. No modal.
   - Add a "View Diagram" button to each Leg in the rendered Itinerary
   - Wire click handler to open the TrainDiagram modal for that Leg's Service
   - Provide a close button or overlay click to dismiss the modal
@@ -47,14 +49,14 @@ Batch B tasks complete the Resurrection craft: interactive SVG diagrams (M1), of
 
 ### M2: Tunnel Test + Kippu Stamp + URL Hash Sharing
 
-- [ ] 2.1 Implement `src/engine/shareHash.ts`
+- [x] 2.1 Implement `src/engine/shareHash.ts`
   - Implement `encodePlanHash(req)` → `#plan=ORIGIN~DEST~DEPMINS~PACE~JRFLAG`
   - Implement `decodePlanHash(hash, dataset)` → `PlanRequest | null`
   - Validate origin/destination station IDs, departure range [360, 1350], transfer pace ∈ {0.8, 1.0, 1.5}
   - Reject non-canonical or malformed input (extra fields, unknown stations, fractional departure)
   - _Requirements: M2.3_
 
-- [ ] 2.2 Add Unit tests for shareHash encode/decode
+- [x] 2.2 Add Unit tests for shareHash encode/decode
   - Property test: round-trip `decodePlanHash(encodePlanHash(req)) === req`
   - Unit test malformed input: wrong prefix, missing/extra fields, unknown stations, out-of-range departure, non-canonical encoding
   - _Requirements: M2.3_
@@ -73,6 +75,7 @@ Batch B tasks complete the Resurrection craft: interactive SVG diagrams (M1), of
   - _Requirements: M2.2_
 
 - [ ] 2.5 Integrate URL hash sharing into App
+  - Partial: `Copy Share Link` (with a read-only link field and a 2-second `Link Copied!` confirmation) and decode-on-load / `hashchange` are done. An invalid hash silently falls back to Preset Demo 2 with no error message yet.
   - Add a "Share" button next to plan results
   - Display the encoded hash in a text field for copy/paste
   - On app load, check URL hash and auto-populate Planner_Desk if valid hash is present
@@ -89,27 +92,29 @@ Batch B tasks complete the Resurrection craft: interactive SVG diagrams (M1), of
 
 ### M3: Jikokuhyo Cell Click-to-Plan + 3-Button Pace Switcher
 
-- [ ] 3.1 Implement `src/components/PaceSwitcher.tsx`
+- [x] 3.1 Implement `src/components/PaceSwitcher.tsx`
+  - Built inline in `PlannerDesk` as three `aria-pressed` segmented buttons (0.8× Brisk 急ぎ, 1.0× Standard 標準, 1.5× Relaxed ゆとり); no separate component file.
   - Render three labeled buttons: `0.8× (Fast)`, `1.0× (Normal)`, `1.5× (Relaxed)`
   - Highlight the currently-active pace button with contrasting background
   - On click, call `onChange(pace)` to update the request and trigger a replan
   - Persist the selected pace to URL hash (if sharing is enabled)
   - _Requirements: M3.2_
 
-- [ ] 3.2 Add click handlers to `JikokuhyoGrid`
+- [x] 3.2 Add click handlers to `JikokuhyoGrid`
   - On non-pass-through cell click, extract Service ID and boarding Station ID
   - Auto-populate or offer a destination selector
   - Update Planner_Desk request and trigger a replan
   - Confirm destination selection before replanning (optional UX refinement)
   - _Requirements: M3.1_
 
-- [ ] 3.3 Integrate pace switcher into Planner_Desk
+- [x] 3.3 Integrate pace switcher into Planner_Desk
   - Replace the manual transfer pace input with the PaceSwitcher component
   - On pace button click, update the request, replan, and re-share the hash
   - Smooth UI transition (no flicker or layout jank)
   - _Requirements: M3.2_
 
 - [ ] 3.4 Write unit tests for click-to-plan and pace switching
+  - Partial: `src/App.test.tsx` smoke tests cover pace re-plan, cell click to Plan from here, Tunnel Test, Kippu stamp and the diagram view. URL hash update on pace change is not implemented.
   - Test grid cell click detection and Service/Station extraction
   - Test pace button state changes and re-planning
   - Test URL hash update on pace change
@@ -170,9 +175,9 @@ For offline/print/UI milestones:
 
 ## Success Criteria
 
-- [ ] M1 complete: TrainDiagram modal renders and integrates into Itinerary view
+- [x] M1 complete: TrainDiagram renders as a stringline view and integrates with the selected leg
 - [ ] M2 complete: Tunnel test passes (offline), Kippu prints with stamp, URL hash shares and loads plans
-- [ ] M3 complete: Grid cells are clickable, pace buttons update and persist, URL hash reflects pace
+- [ ] M3 complete: Grid cells are clickable and pace buttons re-plan; URL hash does not yet reflect pace
 - [ ] M4 complete: Engine test guard hook loads and runs on save, property suite runs 100+ iterations and all pass, mock regression is caught
 - [ ] All verification gates pass: validate, test (100 runs), build
 - [ ] Manual offline, print, and UI tests confirm expected behavior

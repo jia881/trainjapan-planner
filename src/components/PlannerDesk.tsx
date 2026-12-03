@@ -29,10 +29,10 @@ export const SAVED_TRIPS_KEY = 'trainjapan_saved_trips_v1';
 
 export type RouteView = 'primary' | 'covered';
 
-const PACES: { value: TransferPace; label: string; ja: string }[] = [
-  { value: 0.8, label: '0.8× Brisk', ja: '急ぎ' },
-  { value: 1.0, label: '1.0× Standard', ja: '標準' },
-  { value: 1.5, label: '1.5× Relaxed', ja: 'ゆとり' },
+const PACES: { value: TransferPace; name: string; ja: string }[] = [
+  { value: 0.8, name: 'Brisk', ja: '急ぎ' },
+  { value: 1.0, name: 'Standard', ja: '標準' },
+  { value: 1.5, name: 'Relaxed', ja: 'ゆとり' },
 ];
 
 interface PlannerDeskProps {
@@ -150,18 +150,30 @@ export default function PlannerDesk({
   const [timeText, setTimeText] = useState(formatHHMM(initialRequest.departureMinutes));
   const [pace, setPace] = useState<TransferPace>(initialRequest.transferPace);
   const [jrPass, setJrPass] = useState(initialRequest.jrPassEnabled);
-  const [activePresetId, setActivePresetId] = useState<string | null>(
-    () =>
-      PRESET_DEMOS.find(
-        (p) =>
-          p.originStationId === initialRequest.originStationId &&
-          p.destinationStationId === initialRequest.destinationStationId &&
-          p.departureMinutes === initialRequest.departureMinutes &&
-          p.transferPace === initialRequest.transferPace &&
-          p.jrPassEnabled === initialRequest.jrPassEnabled
-      )?.id ?? null
-  );
 
+  // Mirror the request into the form whenever it changes from outside this form
+  // (preset, saved trip, "Plan from here", shared URL hash). Plain typing leaves
+  // outcome.request untouched, so manual edits are never overwritten.
+  const [syncedRequest, setSyncedRequest] = useState(outcome.request);
+  if (syncedRequest !== outcome.request) {
+    const r = outcome.request;
+    setSyncedRequest(r);
+    setOrigin(r.originStationId);
+    setDestination(r.destinationStationId);
+    setTimeText(formatHHMM(r.departureMinutes));
+    setPace(r.transferPace);
+    setJrPass(r.jrPassEnabled);
+  }
+
+  const activePresetId =
+    PRESET_DEMOS.find(
+      (p) =>
+        p.originStationId === outcome.request.originStationId &&
+        p.destinationStationId === outcome.request.destinationStationId &&
+        p.departureMinutes === outcome.request.departureMinutes &&
+        p.transferPace === outcome.request.transferPace &&
+        p.jrPassEnabled === outcome.request.jrPassEnabled
+    )?.id ?? null;
   const [loaded] = useState(() => loadSavedTrips(dataset));
   const [trips, setTrips] = useState<SavedTrip[]>(loaded.trips);
   const [notices, setNotices] = useState<Notice[]>(loaded.notices);
@@ -199,7 +211,6 @@ export default function PlannerDesk({
 
   function handleSubmit(event: FormEvent) {
     event.preventDefault();
-    setActivePresetId(null);
     onPlan({
       originStationId: origin,
       destinationStationId: destination,
@@ -209,14 +220,21 @@ export default function PlannerDesk({
     });
   }
 
-  function applyRequest(request: PlanRequest, presetId: string | null) {
-    setOrigin(request.originStationId);
-    setDestination(request.destinationStationId);
-    setTimeText(formatHHMM(request.departureMinutes));
-    setPace(request.transferPace);
-    setJrPass(request.jrPassEnabled);
-    setActivePresetId(presetId);
+  function applyRequest(request: PlanRequest) {
+    // The form follows outcome.request, so planning is enough to fill the inputs.
     onPlan(request);
+  }
+
+  /** Pace buttons re-route immediately with the other form values as they stand. */
+  function handlePaceClick(next: TransferPace) {
+    setPace(next);
+    onPlan({
+      originStationId: origin,
+      destinationStationId: destination,
+      departureMinutes: commitTime(),
+      transferPace: next,
+      jrPassEnabled: jrPass,
+    });
   }
 
   function writeTrips(next: SavedTrip[]): boolean {
@@ -398,16 +416,13 @@ export default function PlannerDesk({
                 title={demo.description}
                 aria-pressed={activePresetId === demo.id}
                 onClick={() =>
-                  applyRequest(
-                    {
-                      originStationId: demo.originStationId,
-                      destinationStationId: demo.destinationStationId,
-                      departureMinutes: demo.departureMinutes,
-                      transferPace: demo.transferPace,
-                      jrPassEnabled: demo.jrPassEnabled,
-                    },
-                    demo.id
-                  )
+                  applyRequest({
+                    originStationId: demo.originStationId,
+                    destinationStationId: demo.destinationStationId,
+                    departureMinutes: demo.departureMinutes,
+                    transferPace: demo.transferPace,
+                    jrPassEnabled: demo.jrPassEnabled,
+                  })
                 }
                 className={`flex items-baseline gap-2 border px-2 py-1.5 text-left text-sm ${
                   activePresetId === demo.id
@@ -469,39 +484,48 @@ export default function PlannerDesk({
             <p className="text-xs font-bold text-stamp">Pick two different stations to plan a trip.</p>
           )}
 
-          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-            <label className="block min-w-0">
-              <span className="field-label">Departure 出発時刻</span>
-              <input
-                type="time"
-                className="field-control tabular w-full min-w-0"
-                min="06:00"
-                max="22:30"
-                step={60}
-                value={timeText}
-                onChange={(e) => setTimeText(e.target.value)}
-                onBlur={() => commitTime()}
-              />
-            </label>
-            <label className="block min-w-0">
-              <span className="field-label">Transfer Pace 乗換</span>
-              <select
-                className="field-control w-full min-w-0"
-                value={String(pace)}
-                onChange={(e) => {
-                  const next = PACES.find((p) => String(p.value) === e.target.value);
-                  if (next) setPace(next.value);
-                }}
-              >
-                {PACES.map((p) => (
-                  <option key={p.value} value={String(p.value)}>
-                    {p.label} {p.ja}
-                  </option>
-                ))}
-              </select>
-            </label>
-          </div>
+          <label className="block min-w-0">
+            <span className="field-label">Departure 出発時刻</span>
+            <input
+              type="time"
+              className="field-control tabular w-full min-w-0"
+              min="06:00"
+              max="22:30"
+              step={60}
+              value={timeText}
+              onChange={(e) => setTimeText(e.target.value)}
+              onBlur={() => commitTime()}
+            />
+          </label>
           <p className="-mt-1 text-[0.7rem] text-[#5b5040]">Service day 06:00–22:30; times outside are clamped.</p>
+
+          <div className="min-w-0">
+            <p id="pace-label" className="field-label">
+              Transfer Pace 乗換
+            </p>
+            <div
+              role="group"
+              aria-labelledby="pace-label"
+              className="grid grid-cols-3 overflow-hidden rounded-[2px] border border-ink"
+            >
+              {PACES.map((p) => (
+                <button
+                  key={p.value}
+                  type="button"
+                  aria-pressed={pace === p.value}
+                  onClick={() => handlePaceClick(p.value)}
+                  className={`min-w-0 border-r border-ink px-1 py-1.5 text-center last:border-r-0 ${
+                    pace === p.value ? 'bg-midori text-white' : 'bg-[#fffdf5] text-ink hover:bg-white'
+                  }`}
+                >
+                  <span className="tabular block text-sm font-black">{p.value.toFixed(1)}×</span>
+                  <span className="block text-[0.7rem] font-bold leading-tight">
+                    {p.name} <span lang="ja">{p.ja}</span>
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
 
           <label className="flex cursor-pointer items-center gap-2 text-sm font-bold">
             <input
@@ -642,16 +666,13 @@ export default function PlannerDesk({
                     type="button"
                     className="desk-button px-2 py-1 text-xs"
                     onClick={() =>
-                      applyRequest(
-                        {
-                          originStationId: trip.originStationId,
-                          destinationStationId: trip.destinationStationId,
-                          departureMinutes: trip.departureMinutes,
-                          transferPace: trip.transferPace,
-                          jrPassEnabled: trip.jrPassEnabled,
-                        },
-                        null
-                      )
+                      applyRequest({
+                        originStationId: trip.originStationId,
+                        destinationStationId: trip.destinationStationId,
+                        departureMinutes: trip.departureMinutes,
+                        transferPace: trip.transferPace,
+                        jrPassEnabled: trip.jrPassEnabled,
+                      })
                     }
                   >
                     <RotateCcw aria-hidden="true" className="h-3.5 w-3.5" />

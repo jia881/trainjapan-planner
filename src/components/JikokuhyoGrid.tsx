@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Dataset, Direction, JrPassRule, Leg, Service } from '../engine/types';
 import { formatHHMM } from '../engine/time';
 
@@ -12,6 +12,8 @@ interface JikokuhyoGridProps {
   selectedLeg: Leg | null;
   /** When true, columns show JR / +¥ badges from the pass rules (Requirement 10.10). */
   jrPassEnabled: boolean;
+  /** When given, stop cells become buttons and the action bar offers "Plan from here". */
+  onPickDeparture?: (stationId: string, minutes: number) => void;
 }
 
 const DIRECTIONS: { value: Direction; en: string; ja: string }[] = [
@@ -47,8 +49,10 @@ export default function JikokuhyoGrid({
   onDirectionChange,
   selectedLeg,
   jrPassEnabled,
+  onPickDeparture,
 }: JikokuhyoGridProps) {
   const scrollerRef = useRef<HTMLDivElement>(null);
+  const [picked, setPicked] = useState<{ serviceId: string; stationId: string } | null>(null);
 
   const line = dataset.lines.find((l) => l.id === lineId) ?? dataset.lines[0];
   const stationById = useMemo(
@@ -80,6 +84,14 @@ export default function JikokuhyoGrid({
     selectedLeg && selectedLeg.lineId === line?.id && services.some((s) => s.id === selectedLeg.serviceId)
       ? selectedLeg
       : null;
+
+  // A picked cell only counts while its column is on screen (line or direction may have changed).
+  const pickedService = picked ? services.find((s) => s.id === picked.serviceId) : undefined;
+  const pickedStop =
+    picked && pickedService
+      ? pickedService.stops.find((s) => s.stationId === picked.stationId && s.passThrough !== true)
+      : undefined;
+  const pickedStation = picked ? stationById.get(picked.stationId) : undefined;
 
   // Bring the selected column into view (guarded: jsdom has no scrollIntoView).
   const activeServiceId = activeLeg?.serviceId;
@@ -285,7 +297,7 @@ export default function JikokuhyoGrid({
                           activeLeg !== null && selected && isAlight && stop.minutes === activeLeg.alightMinutes;
                         const circled = boardCell || alightCell;
                         const role = boardCell ? 'board' : 'alight';
-                        content = circled ? (
+                        const label = circled ? (
                           <span
                             className="grease-circle tabular"
                             data-circle={role}
@@ -295,6 +307,25 @@ export default function JikokuhyoGrid({
                           </span>
                         ) : (
                           <span className="tabular">{time}</span>
+                        );
+                        const isPicked = picked?.serviceId === service.id && picked.stationId === stationId;
+                        content = onPickDeparture ? (
+                          <button
+                            type="button"
+                            aria-pressed={isPicked}
+                            aria-label={`Select ${service.trainType} No.${serviceNumber(service)} at ${
+                              station?.nameEn ?? stationId
+                            } ${time}`}
+                            data-stop-cell
+                            onClick={() => setPicked(isPicked ? null : { serviceId: service.id, stationId })}
+                            className={`min-w-[3.4rem] cursor-pointer rounded-[2px] px-1 py-0.5 hover:bg-[#fff6d6] ${
+                              isPicked ? 'bg-[#fff0b8] outline outline-2 outline-ink' : ''
+                            }`}
+                          >
+                            {label}
+                          </button>
+                        ) : (
+                          label
                         );
                       }
                       return (
@@ -316,6 +347,38 @@ export default function JikokuhyoGrid({
           <p className="p-4 text-sm">No services in this direction.</p>
         )}
       </div>
+
+      {onPickDeparture && pickedService && pickedStop && (
+        <div
+          role="region"
+          aria-label="Selected timetable cell"
+          className="no-print flex shrink-0 flex-wrap items-center gap-x-3 gap-y-1.5 border-t-2 border-ink bg-[#f1e9d2] px-3 py-1.5 text-sm"
+        >
+          <p className="tabular min-w-0 flex-1">
+            Selected:{' '}
+            <b>
+              {pickedService.trainType} No.{serviceNumber(pickedService)}
+            </b>{' '}
+            · {pickedStation?.nameEn ?? picked?.stationId} (<span lang="ja">{pickedStation?.nameJa}</span>){' '}
+            <b>{formatHHMM(pickedStop.minutes)}</b>
+          </p>
+          <div className="flex shrink-0 gap-2">
+            <button
+              type="button"
+              className="desk-button desk-button-midori px-2 py-1 text-xs"
+              onClick={() => {
+                onPickDeparture(pickedStop.stationId, pickedStop.minutes);
+                setPicked(null);
+              }}
+            >
+              Plan from here <span lang="ja">(ここから検索)</span>
+            </button>
+            <button type="button" className="desk-button px-2 py-1 text-xs" onClick={() => setPicked(null)}>
+              Dismiss
+            </button>
+          </div>
+        </div>
+      )}
     </section>
   );
 }

@@ -140,7 +140,7 @@ export default function App() {
         <div
           className={`${
             mobileTab === 'sheet' ? 'block' : 'hidden'
-          } min-w-0 h-[78vh] lg:sticky lg:top-3 lg:block lg:self-start lg:max-h-[calc(100vh-7.5rem)] [&>section]:h-full lg:[&>section]:max-h-full`}
+          } min-w-0 h-[78vh] lg:h-auto lg:sticky lg:top-3 lg:block lg:self-start lg:max-h-[calc(100vh-7.5rem)] [&>section]:h-full lg:[&>section]:h-auto lg:[&>section]:max-h-full`}
         >
           <JikokuhyoGrid
             dataset={DATASET}

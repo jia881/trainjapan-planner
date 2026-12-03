@@ -1,0 +1,111 @@
+[
+  {
+    "id": "LN_TOKAIDO_SHINKANSEN",
+    "nameEn": "Tokaido Shinkansen",
+    "nameJa": "東海道新幹線",
+    "stationIds": [
+      "STA_TOKYO",
+      "STA_SHINAGAWA",
+      "STA_SHIN_YOKOHAMA",
+      "STA_SHIZUOKA",
+      "STA_HAMAMATSU",
+      "STA_NAGOYA",
+      "STA_KYOTO",
+      "STA_SHIN_OSAKA"
+    ]
+  },
+  {
+    "id": "LN_SANYO_SHINKANSEN",
+    "nameEn": "Sanyo Shinkansen",
+    "nameJa": "山陽新幹線",
+    "stationIds": [
+      "STA_SHIN_OSAKA",
+      "STA_SHIN_KOBE",
+      "STA_HIMEJI",
+      "STA_OKAYAMA",
+      "STA_HIROSHIMA",
+      "STA_KOKURA",
+      "STA_HAKATA"
+    ]
+  },
+  {
+    "id": "LN_KYUSHU_SHINKANSEN",
+    "nameEn": "Kyushu Shinkansen",
+    "nameJa": "九州新幹線",
+    "stationIds": [
+      "STA_HAKATA",
+      "STA_SHIN_TOSU",
+      "STA_KUMAMOTO",
+      "STA_KAGOSHIMA_CHUO"
+    ]
+  },
+  {
+    "id": "LN_TOHOKU_SHINKANSEN",
+    "nameEn": "Tohoku Shinkansen",
+    "nameJa": "東北新幹線",
+    "stationIds": [
+      "STA_TOKYO",
+      "STA_UENO",
+      "STA_OMIYA",
+      "STA_UTSUNOMIYA",
+      "STA_FUKUSHIMA",
+      "STA_SENDAI",
+      "STA_MORIOKA",
+      "STA_SHIN_AOMORI"
+    ]
+  },
+  {
+    "id": "LN_HOKURIKU_SHINKANSEN",
+    "nameEn": "Hokuriku Shinkansen",
+    "nameJa": "北陸新幹線",
+    "stationIds": [
+      "STA_TOKYO",
+      "STA_UENO",
+      "STA_OMIYA",
+      "STA_TAKASAKI",
+      "STA_KARUIZAWA",
+      "STA_NAGANO",
+      "STA_TOYAMA",
+      "STA_KANAZAWA",
+      "STA_FUKUI",
+      "STA_TSURUGA"
+    ]
+  },
+  {
+    "id": "LN_KOSEI_THUNDERBIRD",
+    "nameEn": "Kosei Line (Thunderbird Limited Express)",
+    "nameJa": "湖西線（特急サンダーバード）",
+    "stationIds": [
+      "STA_TSURUGA",
+      "STA_OMI_IMAZU",
+      "STA_KYOTO",
+      "STA_SHIN_OSAKA",
+      "STA_OSAKA"
+    ]
+  },
+  {
+    "id": "LN_YAMANOTE",
+    "nameEn": "Yamanote Line",
+    "nameJa": "山手線",
+    "stationIds": [
+      "STA_TOKYO",
+      "STA_SHINAGAWA",
+      "STA_SHIBUYA",
+      "STA_SHINJUKU",
+      "STA_IKEBUKURO",
+      "STA_UENO"
+    ]
+  },
+  {
+    "id": "LN_NARITA_EXPRESS",
+    "nameEn": "Narita Express",
+    "nameJa": "成田エクスプレス",
+    "stationIds": [
+      "STA_NARITA_AIRPORT_T1",
+      "STA_TOKYO",
+      "STA_SHINAGAWA",
+      "STA_SHIBUYA",
+      "STA_SHINJUKU"
+    ]
+  }
+]

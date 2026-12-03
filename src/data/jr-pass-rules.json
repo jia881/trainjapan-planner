@@ -1,0 +1,50 @@
+{
+  "rules": [
+    {
+      "trainType": "Nozomi",
+      "covered": false,
+      "surchargeJpy": 4900
+    },
+    {
+      "trainType": "Mizuho",
+      "covered": false,
+      "surchargeJpy": 3500
+    },
+    {
+      "trainType": "Hikari",
+      "covered": true
+    },
+    {
+      "trainType": "Sakura",
+      "covered": true
+    },
+    {
+      "trainType": "Hayabusa",
+      "covered": true
+    },
+    {
+      "trainType": "Yamabiko",
+      "covered": true
+    },
+    {
+      "trainType": "Kagayaki",
+      "covered": true
+    },
+    {
+      "trainType": "Hakutaka",
+      "covered": true
+    },
+    {
+      "trainType": "Thunderbird",
+      "covered": true
+    },
+    {
+      "trainType": "Yamanote",
+      "covered": true
+    },
+    {
+      "trainType": "Narita Express",
+      "covered": true
+    }
+  ]
+}

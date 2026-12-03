@@ -1,0 +1,3982 @@
+[
+  {
+    "id": "SVC_NOZOMI_TKD_DOWN_1",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 380
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 387
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 398
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 435,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 455,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 480
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 505
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 530
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_DOWN_2",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 440
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 447
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 458
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 495,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 515,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 540
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 565
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 590
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_DOWN_3",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 500
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 507
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 518
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 555,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 575,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 600
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 625
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 650
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_DOWN_4",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 580
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 587
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 598
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 635,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 655,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 680
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 705
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 730
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_DOWN_5",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 700
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 707
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 718
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 755,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 775,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 800
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 825
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 850
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_DOWN_6",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 820
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 827
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 838
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 875,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 895,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 920
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 945
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 970
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_DOWN_7",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 940
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 947
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 958
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 995,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 1015,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 1040
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 1065
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1090
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_DOWN_8",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 1060
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 1067
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 1078
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 1115,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 1135,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 1160
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 1185
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1210
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_UP_1",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 390
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 415
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 440
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 465,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 485,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 522
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 533
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 540
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_UP_2",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 450
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 475
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 500
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 525,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 545,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 582
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 593
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 600
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_UP_3",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 520
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 545
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 570
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 595,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 615,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 652
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 663
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 670
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_UP_4",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 600
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 625
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 650
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 675,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 695,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 732
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 743
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 750
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_UP_5",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 720
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 745
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 770
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 795,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 815,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 852
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 863
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 870
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_UP_6",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 840
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 865
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 890
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 915,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 935,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 972
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 983
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 990
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_UP_7",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 960
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 985
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 1010
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 1035,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 1055,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 1092
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 1103
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 1110
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_TKD_UP_8",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1080
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 1105
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 1130
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 1155,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 1175,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 1212
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 1223
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 1230
+      }
+    ]
+  },
+  {
+    "id": "SVC_HIKARI_TKD_DOWN_1",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Hikari",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 370
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 379
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 394
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 444
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 471
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 505
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 539
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 573
+      }
+    ]
+  },
+  {
+    "id": "SVC_HIKARI_TKD_DOWN_2",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Hikari",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 630
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 639
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 654
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 704
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 731
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 765
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 799
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 833
+      }
+    ]
+  },
+  {
+    "id": "SVC_HIKARI_TKD_DOWN_3",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Hikari",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 930
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 939
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 954
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 1004
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 1031
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 1065
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 1099
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1133
+      }
+    ]
+  },
+  {
+    "id": "SVC_HIKARI_TKD_UP_1",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Hikari",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 385
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 419
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 453
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 486
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 513
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 563
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 578
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 588
+      }
+    ]
+  },
+  {
+    "id": "SVC_HIKARI_TKD_UP_2",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Hikari",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 645
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 679
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 713
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 746
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 773
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 823
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 838
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 848
+      }
+    ]
+  },
+  {
+    "id": "SVC_HIKARI_TKD_UP_3",
+    "lineId": "LN_TOKAIDO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Hikari",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 945
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 979
+      },
+      {
+        "stationId": "STA_NAGOYA",
+        "minutes": 1013
+      },
+      {
+        "stationId": "STA_HAMAMATSU",
+        "minutes": 1046
+      },
+      {
+        "stationId": "STA_SHIZUOKA",
+        "minutes": 1073
+      },
+      {
+        "stationId": "STA_SHIN_YOKOHAMA",
+        "minutes": 1123
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 1138
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 1148
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_DOWN_1",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 450
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 462,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 475,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 495
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 535
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 570
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 585
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_DOWN_2",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 510
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 522,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 535,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 555
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 595
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 630
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 645
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_DOWN_3",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 590
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 602,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 615,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 635
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 675
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 710
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 725
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_DOWN_4",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 710
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 722,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 735,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 755
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 795
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 830
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 845
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_DOWN_5",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 830
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 842,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 855,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 875
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 915
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 950
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 965
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_DOWN_6",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 950
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 962,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 975,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 995
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 1035
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 1070
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1085
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_DOWN_7",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1070
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 1082,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 1095,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 1115
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 1155
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 1190
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1205
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_DOWN_8",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1190
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 1202,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 1215,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 1235
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 1275
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 1310
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1325
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_UP_1",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 400
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 415
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 450
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 490
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 510,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 523,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 535
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_UP_2",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 470
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 485
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 520
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 560
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 580,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 593,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 605
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_UP_3",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 540
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 555
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 590
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 630
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 650,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 663,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 675
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_UP_4",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 620
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 635
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 670
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 710
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 730,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 743,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 755
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_UP_5",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 740
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 755
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 790
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 830
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 850,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 863,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 875
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_UP_6",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 860
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 875
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 910
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 950
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 970,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 983,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 995
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_UP_7",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 980
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 995
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 1030
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 1070
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 1090,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 1103,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1115
+      }
+    ]
+  },
+  {
+    "id": "SVC_NOZOMI_SNY_UP_8",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Nozomi",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1100
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 1115
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 1150
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 1190
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 1210,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 1223,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1235
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_SNY_DOWN_1",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 440
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 453
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 468
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 490
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 534
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 572
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 589
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_SNY_DOWN_2",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 680
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 693
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 708
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 730
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 774
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 812
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 829
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_SNY_DOWN_3",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 920
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 933
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 948
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 970
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 1014
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 1052
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1069
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_SNY_DOWN_4",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1160
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 1173
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 1188
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 1210
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 1254
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 1292
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1309
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_SNY_UP_1",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 430
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 447
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 485
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 529
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 551
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 565
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 579
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_SNY_UP_2",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 670
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 687
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 725
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 769
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 791
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 805
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 819
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_SNY_UP_3",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 910
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 927
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 965
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 1009
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 1031
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 1045
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1059
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_SNY_UP_4",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1150
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 1167
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 1205
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 1249
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 1271
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 1285
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1299
+      }
+    ]
+  },
+  {
+    "id": "SVC_HIKARI_SNY_DOWN_1",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Hikari",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 600
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 617
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 635
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 663
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 719
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 768
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 789
+      }
+    ]
+  },
+  {
+    "id": "SVC_HIKARI_SNY_UP_1",
+    "lineId": "LN_SANYO_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Hikari",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 610
+      },
+      {
+        "stationId": "STA_KOKURA",
+        "minutes": 631
+      },
+      {
+        "stationId": "STA_HIROSHIMA",
+        "minutes": 680
+      },
+      {
+        "stationId": "STA_OKAYAMA",
+        "minutes": 736
+      },
+      {
+        "stationId": "STA_HIMEJI",
+        "minutes": 764
+      },
+      {
+        "stationId": "STA_SHIN_KOBE",
+        "minutes": 782
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 799
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_KYS_DOWN_1",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 480
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 493
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 516
+      },
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 568
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_KYS_DOWN_2",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 700
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 713
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 736
+      },
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 788
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_KYS_DOWN_3",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 920
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 933
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 956
+      },
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 1008
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_KYS_DOWN_4",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1140
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 1153
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 1176
+      },
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 1228
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_KYS_UP_1",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 500
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 552
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 575
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 588
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_KYS_UP_2",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 720
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 772
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 795
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 808
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_KYS_UP_3",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 940
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 992
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 1015
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1028
+      }
+    ]
+  },
+  {
+    "id": "SVC_SAKURA_KYS_UP_4",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Sakura",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 1160
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 1212
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 1235
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1248
+      }
+    ]
+  },
+  {
+    "id": "SVC_MIZUHO_KYS_DOWN_1",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Mizuho",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 460
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 472,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 493
+      },
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 540
+      }
+    ]
+  },
+  {
+    "id": "SVC_MIZUHO_KYS_DOWN_2",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Mizuho",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 760
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 772,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 793
+      },
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 840
+      }
+    ]
+  },
+  {
+    "id": "SVC_MIZUHO_KYS_DOWN_3",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Mizuho",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1060
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 1072,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 1093
+      },
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 1140
+      }
+    ]
+  },
+  {
+    "id": "SVC_MIZUHO_KYS_UP_1",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Mizuho",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 440
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 487
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 508,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 520
+      }
+    ]
+  },
+  {
+    "id": "SVC_MIZUHO_KYS_UP_2",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Mizuho",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 740
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 787
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 808,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 820
+      }
+    ]
+  },
+  {
+    "id": "SVC_MIZUHO_KYS_UP_3",
+    "lineId": "LN_KYUSHU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Mizuho",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_KAGOSHIMA_CHUO",
+        "minutes": 1040
+      },
+      {
+        "stationId": "STA_KUMAMOTO",
+        "minutes": 1087
+      },
+      {
+        "stationId": "STA_SHIN_TOSU",
+        "minutes": 1108,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_HAKATA",
+        "minutes": 1120
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAYABUSA_THK_DOWN_1",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Hayabusa",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 400
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 405
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 425
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 450,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 485,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 505
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 545
+      },
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 595
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAYABUSA_THK_DOWN_2",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Hayabusa",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 520
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 525
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 545
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 570,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 605,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 625
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 665
+      },
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 715
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAYABUSA_THK_DOWN_3",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Hayabusa",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 700
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 705
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 725
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 750,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 785,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 805
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 845
+      },
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 895
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAYABUSA_THK_DOWN_4",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Hayabusa",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 1000
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 1005
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 1025
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 1050,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 1085,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 1105
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 1145
+      },
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 1195
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAYABUSA_THK_UP_1",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Hayabusa",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 410
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 460
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 500
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 520,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 555,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 580
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 600
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 605
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAYABUSA_THK_UP_2",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Hayabusa",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 530
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 580
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 620
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 640,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 675,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 700
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 720
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 725
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAYABUSA_THK_UP_3",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Hayabusa",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 710
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 760
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 800
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 820,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 855,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 880
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 900
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 905
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAYABUSA_THK_UP_4",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Hayabusa",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 1010
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 1060
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 1100
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 1120,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 1155,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 1180
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 1200
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 1205
+      }
+    ]
+  },
+  {
+    "id": "SVC_YAMABIKO_THK_DOWN_1",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Yamabiko",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 600
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 607
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 633
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 665
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 711
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 737
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 789
+      },
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 854
+      }
+    ]
+  },
+  {
+    "id": "SVC_YAMABIKO_THK_DOWN_2",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Yamabiko",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 900
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 907
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 933
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 965
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 1011
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 1037
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 1089
+      },
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 1154
+      }
+    ]
+  },
+  {
+    "id": "SVC_YAMABIKO_THK_UP_1",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Yamabiko",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 610
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 675
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 727
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 753
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 799
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 831
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 857
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 864
+      }
+    ]
+  },
+  {
+    "id": "SVC_YAMABIKO_THK_UP_2",
+    "lineId": "LN_TOHOKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Yamabiko",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_SHIN_AOMORI",
+        "minutes": 910
+      },
+      {
+        "stationId": "STA_MORIOKA",
+        "minutes": 975
+      },
+      {
+        "stationId": "STA_SENDAI",
+        "minutes": 1027
+      },
+      {
+        "stationId": "STA_FUKUSHIMA",
+        "minutes": 1053
+      },
+      {
+        "stationId": "STA_UTSUNOMIYA",
+        "minutes": 1099
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 1131
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 1157
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 1164
+      }
+    ]
+  },
+  {
+    "id": "SVC_KAGAYAKI_HKR_DOWN_1",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Kagayaki",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 420
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 425
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 445
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 470,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 485,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 500
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 550
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 570
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 595,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 610
+      }
+    ]
+  },
+  {
+    "id": "SVC_KAGAYAKI_HKR_DOWN_2",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Kagayaki",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 540
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 545
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 565
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 590,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 605,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 620
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 670
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 690
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 715,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 730
+      }
+    ]
+  },
+  {
+    "id": "SVC_KAGAYAKI_HKR_DOWN_3",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Kagayaki",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 660
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 665
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 685
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 710,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 725,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 740
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 790
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 810
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 835,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 850
+      }
+    ]
+  },
+  {
+    "id": "SVC_KAGAYAKI_HKR_DOWN_4",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Kagayaki",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 780
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 785
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 805
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 830,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 845,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 860
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 910
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 930
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 955,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 970
+      }
+    ]
+  },
+  {
+    "id": "SVC_KAGAYAKI_HKR_DOWN_5",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Kagayaki",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 900
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 905
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 925
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 950,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 965,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 980
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 1030
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 1050
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 1075,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 1090
+      }
+    ]
+  },
+  {
+    "id": "SVC_KAGAYAKI_HKR_UP_1",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Kagayaki",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 400
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 415,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 440
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 460
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 510
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 525,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 540,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 565
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 585
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 590
+      }
+    ]
+  },
+  {
+    "id": "SVC_KAGAYAKI_HKR_UP_2",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Kagayaki",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 520
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 535,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 560
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 580
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 630
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 645,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 660,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 685
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 705
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 710
+      }
+    ]
+  },
+  {
+    "id": "SVC_KAGAYAKI_HKR_UP_3",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Kagayaki",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 640
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 655,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 680
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 700
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 750
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 765,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 780,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 805
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 825
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 830
+      }
+    ]
+  },
+  {
+    "id": "SVC_KAGAYAKI_HKR_UP_4",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Kagayaki",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 760
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 775,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 800
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 820
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 870
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 885,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 900,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 925
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 945
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 950
+      }
+    ]
+  },
+  {
+    "id": "SVC_KAGAYAKI_HKR_UP_5",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Kagayaki",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 880
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 895,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 920
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 940
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 990
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 1005,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 1020,
+        "passThrough": true
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 1045
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 1065
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 1070
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAKUTAKA_HKR_DOWN_1",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Hakutaka",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 480
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 486
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 511
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 543
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 561
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 580
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 643
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 668
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 699
+      },
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 718
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAKUTAKA_HKR_DOWN_2",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Down",
+    "trainType": "Hakutaka",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 840
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 846
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 871
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 903
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 921
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 940
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 1003
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 1028
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 1059
+      },
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 1078
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAKUTAKA_HKR_UP_1",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Hakutaka",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 500
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 519
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 550
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 575
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 638
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 656
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 675
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 706
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 731
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 738
+      }
+    ]
+  },
+  {
+    "id": "SVC_HAKUTAKA_HKR_UP_2",
+    "lineId": "LN_HOKURIKU_SHINKANSEN",
+    "direction": "Up",
+    "trainType": "Hakutaka",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 860
+      },
+      {
+        "stationId": "STA_FUKUI",
+        "minutes": 879
+      },
+      {
+        "stationId": "STA_KANAZAWA",
+        "minutes": 910
+      },
+      {
+        "stationId": "STA_TOYAMA",
+        "minutes": 935
+      },
+      {
+        "stationId": "STA_NAGANO",
+        "minutes": 998
+      },
+      {
+        "stationId": "STA_KARUIZAWA",
+        "minutes": 1016
+      },
+      {
+        "stationId": "STA_TAKASAKI",
+        "minutes": 1035
+      },
+      {
+        "stationId": "STA_OMIYA",
+        "minutes": 1066
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 1091
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 1098
+      }
+    ]
+  },
+  {
+    "id": "SVC_THUNDERBIRD_KSI_DOWN_1",
+    "lineId": "LN_KOSEI_THUNDERBIRD",
+    "direction": "Down",
+    "trainType": "Thunderbird",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 616
+      },
+      {
+        "stationId": "STA_OMI_IMAZU",
+        "minutes": 641
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 676
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 696
+      },
+      {
+        "stationId": "STA_OSAKA",
+        "minutes": 701
+      }
+    ]
+  },
+  {
+    "id": "SVC_THUNDERBIRD_KSI_DOWN_2",
+    "lineId": "LN_KOSEI_THUNDERBIRD",
+    "direction": "Down",
+    "trainType": "Thunderbird",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 736
+      },
+      {
+        "stationId": "STA_OMI_IMAZU",
+        "minutes": 761
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 796
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 816
+      },
+      {
+        "stationId": "STA_OSAKA",
+        "minutes": 821
+      }
+    ]
+  },
+  {
+    "id": "SVC_THUNDERBIRD_KSI_DOWN_3",
+    "lineId": "LN_KOSEI_THUNDERBIRD",
+    "direction": "Down",
+    "trainType": "Thunderbird",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 856
+      },
+      {
+        "stationId": "STA_OMI_IMAZU",
+        "minutes": 881
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 916
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 936
+      },
+      {
+        "stationId": "STA_OSAKA",
+        "minutes": 941
+      }
+    ]
+  },
+  {
+    "id": "SVC_THUNDERBIRD_KSI_DOWN_4",
+    "lineId": "LN_KOSEI_THUNDERBIRD",
+    "direction": "Down",
+    "trainType": "Thunderbird",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 1000
+      },
+      {
+        "stationId": "STA_OMI_IMAZU",
+        "minutes": 1025
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 1060
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1080
+      },
+      {
+        "stationId": "STA_OSAKA",
+        "minutes": 1085
+      }
+    ]
+  },
+  {
+    "id": "SVC_THUNDERBIRD_KSI_DOWN_5",
+    "lineId": "LN_KOSEI_THUNDERBIRD",
+    "direction": "Down",
+    "trainType": "Thunderbird",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 1120
+      },
+      {
+        "stationId": "STA_OMI_IMAZU",
+        "minutes": 1145
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 1180
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 1200
+      },
+      {
+        "stationId": "STA_OSAKA",
+        "minutes": 1205
+      }
+    ]
+  },
+  {
+    "id": "SVC_THUNDERBIRD_KSI_UP_1",
+    "lineId": "LN_KOSEI_THUNDERBIRD",
+    "direction": "Up",
+    "trainType": "Thunderbird",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_OSAKA",
+        "minutes": 400
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 405
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 425
+      },
+      {
+        "stationId": "STA_OMI_IMAZU",
+        "minutes": 460
+      },
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 485
+      }
+    ]
+  },
+  {
+    "id": "SVC_THUNDERBIRD_KSI_UP_2",
+    "lineId": "LN_KOSEI_THUNDERBIRD",
+    "direction": "Up",
+    "trainType": "Thunderbird",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_OSAKA",
+        "minutes": 600
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 605
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 625
+      },
+      {
+        "stationId": "STA_OMI_IMAZU",
+        "minutes": 660
+      },
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 685
+      }
+    ]
+  },
+  {
+    "id": "SVC_THUNDERBIRD_KSI_UP_3",
+    "lineId": "LN_KOSEI_THUNDERBIRD",
+    "direction": "Up",
+    "trainType": "Thunderbird",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_OSAKA",
+        "minutes": 800
+      },
+      {
+        "stationId": "STA_SHIN_OSAKA",
+        "minutes": 805
+      },
+      {
+        "stationId": "STA_KYOTO",
+        "minutes": 825
+      },
+      {
+        "stationId": "STA_OMI_IMAZU",
+        "minutes": 860
+      },
+      {
+        "stationId": "STA_TSURUGA",
+        "minutes": 885
+      }
+    ]
+  },
+  {
+    "id": "SVC_YAMANOTE_YMN_DOWN_1",
+    "lineId": "LN_YAMANOTE",
+    "direction": "Down",
+    "trainType": "Yamanote",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 480
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 490
+      },
+      {
+        "stationId": "STA_SHIBUYA",
+        "minutes": 502
+      },
+      {
+        "stationId": "STA_SHINJUKU",
+        "minutes": 510
+      },
+      {
+        "stationId": "STA_IKEBUKURO",
+        "minutes": 520
+      },
+      {
+        "stationId": "STA_UENO",
+        "minutes": 535
+      }
+    ]
+  },
+  {
+    "id": "SVC_YAMANOTE_YMN_UP_1",
+    "lineId": "LN_YAMANOTE",
+    "direction": "Up",
+    "trainType": "Yamanote",
+    "reservedSeatOnly": false,
+    "stops": [
+      {
+        "stationId": "STA_UENO",
+        "minutes": 500
+      },
+      {
+        "stationId": "STA_IKEBUKURO",
+        "minutes": 515
+      },
+      {
+        "stationId": "STA_SHINJUKU",
+        "minutes": 525
+      },
+      {
+        "stationId": "STA_SHIBUYA",
+        "minutes": 533
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 545
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 555
+      }
+    ]
+  },
+  {
+    "id": "SVC_NARITA_EXPRESS_NEX_DOWN_1",
+    "lineId": "LN_NARITA_EXPRESS",
+    "direction": "Down",
+    "trainType": "Narita Express",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_NARITA_AIRPORT_T1",
+        "minutes": 380
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 435
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 445
+      },
+      {
+        "stationId": "STA_SHIBUYA",
+        "minutes": 460
+      },
+      {
+        "stationId": "STA_SHINJUKU",
+        "minutes": 470
+      }
+    ]
+  },
+  {
+    "id": "SVC_NARITA_EXPRESS_NEX_DOWN_2",
+    "lineId": "LN_NARITA_EXPRESS",
+    "direction": "Down",
+    "trainType": "Narita Express",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_NARITA_AIRPORT_T1",
+        "minutes": 440
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 495
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 505
+      },
+      {
+        "stationId": "STA_SHIBUYA",
+        "minutes": 520
+      },
+      {
+        "stationId": "STA_SHINJUKU",
+        "minutes": 530
+      }
+    ]
+  },
+  {
+    "id": "SVC_NARITA_EXPRESS_NEX_DOWN_3",
+    "lineId": "LN_NARITA_EXPRESS",
+    "direction": "Down",
+    "trainType": "Narita Express",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_NARITA_AIRPORT_T1",
+        "minutes": 500
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 555
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 565
+      },
+      {
+        "stationId": "STA_SHIBUYA",
+        "minutes": 580
+      },
+      {
+        "stationId": "STA_SHINJUKU",
+        "minutes": 590
+      }
+    ]
+  },
+  {
+    "id": "SVC_NARITA_EXPRESS_NEX_DOWN_4",
+    "lineId": "LN_NARITA_EXPRESS",
+    "direction": "Down",
+    "trainType": "Narita Express",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_NARITA_AIRPORT_T1",
+        "minutes": 560
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 615
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 625
+      },
+      {
+        "stationId": "STA_SHIBUYA",
+        "minutes": 640
+      },
+      {
+        "stationId": "STA_SHINJUKU",
+        "minutes": 650
+      }
+    ]
+  },
+  {
+    "id": "SVC_NARITA_EXPRESS_NEX_UP_1",
+    "lineId": "LN_NARITA_EXPRESS",
+    "direction": "Up",
+    "trainType": "Narita Express",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_SHINJUKU",
+        "minutes": 400
+      },
+      {
+        "stationId": "STA_SHIBUYA",
+        "minutes": 410
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 425
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 435
+      },
+      {
+        "stationId": "STA_NARITA_AIRPORT_T1",
+        "minutes": 490
+      }
+    ]
+  },
+  {
+    "id": "SVC_NARITA_EXPRESS_NEX_UP_2",
+    "lineId": "LN_NARITA_EXPRESS",
+    "direction": "Up",
+    "trainType": "Narita Express",
+    "reservedSeatOnly": true,
+    "stops": [
+      {
+        "stationId": "STA_SHINJUKU",
+        "minutes": 460
+      },
+      {
+        "stationId": "STA_SHIBUYA",
+        "minutes": 470
+      },
+      {
+        "stationId": "STA_SHINAGAWA",
+        "minutes": 485
+      },
+      {
+        "stationId": "STA_TOKYO",
+        "minutes": 495
+      },
+      {
+        "stationId": "STA_NARITA_AIRPORT_T1",
+        "minutes": 550
+      }
+    ]
+  }
+]

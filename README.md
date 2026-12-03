@@ -2,39 +2,54 @@
 
 > **Kiroween 2026 (Resurrection Category)** submission by `jia881`.
 
+**Live demo:** https://jia881.github.io/trainjapan-planner/
+
 ## Resurrection Concept
-Japan's iconic thick printed railway timetables (*Jikokuhyo* / 時刻表) and staffed *Midori-no-Madoguchi* (みどりの窓口) planning counters have largely been replaced by cloud navigation apps. Yet travelers still lose connectivity inside mountain tunnels, rural lines, and international flights.
+Japan's printed railway timetables (*Jikokuhyo* / 時刻表) and staffed *Midori-no-Madoguchi* (みどりの窓口) planning counters have largely been replaced by cloud navigation apps. Travelers still lose connectivity in mountain tunnels, rural lines, and on flights.
 
-**TrainJapan Planner** resurrects the tactile paper *Jikokuhyo* and station-master counter experience as a **100% offline-first PWA** with zero backend or live API dependencies.
-
-*(Background note: Inspired by the author's earlier interactive map project at `trainjapan.me`, rebuilt from scratch during the Kiroween 2026 submission window using Kiro Spec-Driven Development.)*
+TrainJapan Planner brings back the paper *Jikokuhyo* and the station-master counter as a **100% offline-first PWA** with no backend and no runtime API calls.
 
 ## Key Features
-- **Offline Station-Master Routing Engine**: Deterministic earliest-arrival & pass-aware routing across curated major Japanese rail corridors (Tokaido/Sanyo/Hokuriku/Tohoku Shinkansen, Thunderbird, Hida, Narita Express, Haruka, Fuji Excursion).
-- **JR Pass & Surcharge Sanity Checks**: Surfaces *Nozomi*/*Mizuho* supplement rules, all-reserved *Hayabusa*/*Kagayaki* warnings, private-sector surcharges (Fuji Excursion), and realistic transfer buffers.
-- **Interactive Paper *Jikokuhyo* Sheet**: Classic vertical train columns × horizontal station rows (`レ`, `∥`, `指`, `JR`, `+¥`) with red clerk grease-pencil (`○`) highlights linked directly from planned itinerary legs.
-- **Retro *Kippu* Itinerary Slip**: Printable (`@media print`), savable to local offline pocket (`localStorage`), and exportable as plain text / JSON.
-- **True Offline Mode**: Cache-first Service Worker (`public/sw.js`) with live header status reacting to `navigator.onLine`.
+- **Offline routing engine**: Deterministic earliest-arrival search over curated corridors (Tokaido, Sanyo, Hokuriku, and Tohoku Shinkansen, Thunderbird, and more).
+- **JR Pass checks**: Flags *Nozomi*/*Mizuho* supplement fares, all-reserved *Hayabusa*/*Kagayaki* services, and shows covered-only alternatives.
+- **Paper *Jikokuhyo* sheet**: Train columns by station rows with `レ`, `∥`, `指`, `JR`, and `+¥` markers. Clicking a planned leg marks it with a red `○`.
+- **Printable *Kippu* slip**: Print-ready layout (`@media print`), with saved trips kept in `localStorage`.
+- **Offline mode**: A cache-first Service Worker (`public/sw.js`) and a header indicator that follows `navigator.onLine`.
 
-> **Dataset Note**: Bundled schedules represent a *curated representative offline reference timetable* for deterministic planning and demonstration, not live real-time telemetry.
+## Dataset Disclaimer
+Curated representative offline reference timetable — not an official timetable or fare source.
 
-## Verifying Offline Mode
-1. Open the deployed app (or run `npm run build && npm run preview` locally).
-2. Wait for initial load (`OFFLINE DESK READY • 0 API CALLS`).
-3. Open Browser DevTools → **Network** → switch throttling to **Offline**.
-4. Reload the page and run any preset journey, click a leg to highlight the paper *Jikokuhyo*, and open the print preview.
+The bundled schedules are a fixed sample for deterministic planning and demonstration. They are not live real-time data. The same disclaimer appears in the app header, on the Planner Desk, and on the *Kippu* slip.
+
+## Preset Demos
+- **Narita Airport → Kanazawa**: JR Pass covered journey via the Hokuriku Shinkansen.
+- **Tokyo → Hakata**: Shows the Nozomi surcharge against a covered-only alternative.
+- **Shin-Osaka → Kanazawa via Thunderbird & Hokuriku Shinkansen (Tsuruga Transfer)**: Thunderbird from Shin-Osaka to Tsuruga, then a 15-minute transfer to the Hakutaka to Kanazawa. The Thunderbird runs direct, so there is no Kyoto transfer.
+
+## Offline Verification
+Check the app works with no network after the first load.
+
+1. Open the live demo (or run `npm run build && npm run preview` locally) while online.
+2. Wait for the page to finish loading and confirm the header shows the online indicator.
+3. In DevTools, open **Application → Service Workers** and confirm `sw.js` is activated. Under **Cache Storage**, check that `trainjapan-jikokuhyo-v1` holds `index.html`, `manifest.webmanifest`, `icon.svg`, and the `assets/` files.
+4. In DevTools **Network**, set throttling to **Offline**.
+5. Reload the page. The app should load from cache. Run a preset demo, click a leg to highlight it on the *Jikokuhyo* sheet, and open the print preview.
+
+The service worker only makes same-origin requests. It contacts no external hosts, map tiles, or APIs.
 
 ## Built with Kiro
-- **Steering**: `.kiro/steering/{product,tech,structure}.md`
-- **Specs (EARS → Design → Tasks)**: `.kiro/specs/jikokuhyo-offline-planner/`
-- **Agent Hooks**: `.kiro/hooks/timetable-integrity.json` (`PostFileSave` runs `npm run validate:timetables`)
+- **Steering** (`.kiro/steering/`): `product.md`, `tech.md`, and `structure.md` define scope, stack, and quality gates.
+- **Specs** (`.kiro/specs/jikokuhyo-offline-planner/`): `requirements.md` (EARS), `design.md`, and `tasks.md`, followed in order during development.
+- **Agent hook** (`.kiro/hooks/timetable-integrity.json`): Runs `npm run validate:timetables` when files are saved, so bad timetable data is caught early.
 
 ## Development & Verification
 ```bash
 npm install
-npm run validate:timetables
-npm test
-npm run build
+npm run validate:timetables   # data integrity check
+npm run typecheck             # TypeScript strict check
+npm test                      # Vitest unit tests
+npm run build                 # validation, type check, and Vite bundle
+npm run preview               # serve dist/ locally for offline checks
 ```
 
 ## License

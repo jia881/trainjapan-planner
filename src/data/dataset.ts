@@ -59,12 +59,12 @@ export const PRESET_DEMOS: {
   },
   {
     id: "demo-tight-tsuruga-transfer",
-    name: "Shin-Osaka → Kanazawa (Tight Kyoto + Tsuruga Transfer)",
+    name: "Shin-Osaka → Kanazawa via Thunderbird & Hokuriku Shinkansen (Tsuruga Transfer)",
     description:
-      "Multi-leg Hokuriku corridor journey from Shin-Osaka to Kanazawa transferring at Kyoto (borderline 6-min tight connection to Thunderbird) and Tsuruga (Hokuriku Shinkansen).",
+      "Two-leg journey from Shin-Osaka to Kanazawa. Take the Thunderbird from Shin-Osaka to Tsuruga, then transfer to the Hakutaka on the Hokuriku Shinkansen to Kanazawa. The Tsuruga transfer is 15 minutes. The Thunderbird runs direct from Shin-Osaka, so there is no Kyoto transfer.",
     originStationId: "STA_SHIN_OSAKA",
     destinationStationId: "STA_KANAZAWA",
-    departureMinutes: 400, // 06:40 — catches Hikari → tight transfer at Kyoto → Thunderbird → Tsuruga → Hakutaka
+    departureMinutes: 400, // 06:40 — first Thunderbird from Shin-Osaka (06:45) → Tsuruga → Hakutaka
     transferPace: 1.0,
     jrPassEnabled: false,
   },

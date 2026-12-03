@@ -1,0 +1,17 @@
+{
+  "name": "TrainJapan Planner",
+  "short_name": "Jikokuhyo",
+  "description": "Offline Jikokuhyo timetable and Midori-no-Madoguchi planning desk. Curated representative reference timetable, not an official timetable or fare source.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f0e1",
+  "theme_color": "#007a43",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

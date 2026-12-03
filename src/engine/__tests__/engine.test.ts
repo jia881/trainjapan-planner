@@ -143,7 +143,7 @@ describe("Engine Layer Unit Tests", () => {
         });
       });
 
-      describe("Preset Demo 3: Kyoto → Nagano (tight transfer)", () => {
+      describe("Preset Demo 3: Shin-Osaka → Kanazawa (Tsuruga transfer)", () => {
         const preset = PRESET_DEMOS[2];
         if (!preset) throw new Error("Preset demo not found");
         
